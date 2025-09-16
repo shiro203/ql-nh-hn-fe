@@ -1,0 +1,45 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^3.3.3",
+    "@types/mui-datatables": "^4.3.12",
+    "@types/node": "^24.4.0",
+    "ajax": "^0.0.4",
+    "datatables.net-bs5": "^2.3.4",
+    "datatables.net-buttons": "^3.2.5",
+    "datatables.net-buttons-dt": "^3.2.5",
+    "datatables.net-dt": "^2.3.4",
+    "datatables.net-responsive": "^3.0.6",
+    "datatables.net-responsive-bs5": "^3.0.6",
+    "datatables.net-select": "^3.1.0",
+    "datatables.net-vue3": "^3.0.4",
+    "jquery": "^3.7.1",
+    "leaflet": "^1.9.4",
+    "nuxt": "^4.1.0",
+    "primeflex": "^4.0.0",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.3.9",
+    "sweetalert2": "^11.23.0",
+    "typescript": "^5.9.2",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.20",
+    "vue-router": "^4.5.1",
+    "vue-yup-form": "^1.0.8",
+    "yup": "^1.7.0",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/jquery": "^3.5.33",
+    "@types/leaflet": "^1.9.20",
+    "nuxt-primevue": "^3.0.0"
+  }
+}

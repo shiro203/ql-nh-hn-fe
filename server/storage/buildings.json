@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mfmd8lrcmn1a1",
+    "name": "qưe",
+    "address": "eqw",
+    "representative": "eqw",
+    "phone": "0389737719",
+    "cccd": "014202000832",
+    "cccdIssuedDate": "2021-07-12",
+    "lon": 17,
+    "lat": 22
+  },
+  {
+    "id": "mfmd7msp45wiy",
+    "name": "qưe",
+    "address": "eqw",
+    "representative": "eqw",
+    "phone": "0389737719",
+    "cccd": "014202000832",
+    "cccdIssuedDate": "2021-07-12",
+    "lon": 16,
+    "lat": 22
+  },
+  {
+    "id": "mfmaa502hdi9s",
+    "name": "qưe",
+    "address": "qưe",
+    "representative": "qưe",
+    "phone": "qưe",
+    "cccd": "qưe",
+    "cccdIssuedDate": "2021-12-07",
+    "lon": 53,
+    "lat": 24
+  }
+]
